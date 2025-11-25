@@ -1,0 +1,10 @@
+python-telegram-bot
+openai
+pypdf
+python-docx
+pytesseract
+pillow
+SpeechRecognition
+pydub
+
+
